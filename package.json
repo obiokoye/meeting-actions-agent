@@ -1,0 +1,29 @@
+{
+  "name": "meeting-actions-agent",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Turns a meeting transcript into action items with owners and deadlines, using an AI agent with tool calls.",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "15.5.29",
+    "openai": "^4.104.0",
+    "react": "19.1.10",
+    "react-dom": "19.1.10",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "typescript": "^5.6.3",
+    "vitest": "^3.2.4"
+  }
+}
